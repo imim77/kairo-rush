@@ -6,7 +6,7 @@
 
 Open **Friends → Create room → Copy invite**. Send the link privately to up to three friends. Each guest opens the link and selects **Join room**. All players can explore the city and see one another on the map. The host can press **R** or choose **Start sprint** in the room to line everyone up for a five-gate race.
 
-Keep the host tab open. Leaving as the host ends the room. New drivers can join between races. The race clock keeps going in menus. Online sprints use a clear course and drivers can pass through each other.
+Keep the host tab open. Leaving as the host ends the room. New drivers can join between races. The race clock keeps going in menus. Online sprints clear city traffic from the course. Drivers can collide in both free drive and sprints. A rear-end hit can push the other car forward, and a side impact can knock it off its line. Press **X** to recover.
 
 ## Controls
 
